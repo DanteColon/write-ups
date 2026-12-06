@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "sourceFingerprint": "f5740ece6ee36c2abada41f6b72bccb2f5fea300982d56b3e485d793589f23c3",
+  "files": {
+    "README.md": "9477d62fcbd232e62eed0b67b0511895e3d3cb1c0100b05ea22384a3f6c21208",
+    "cve-2026-27212-swiper-prototype-pollution/README.md": "7353b27f6df5f7e9be7c191a209be05c8c0f948c3422cf5abfb2ca2d440dc98d",
+    "cve-2026-27212-swiper-prototype-pollution/assets/cve-2026-27212-cover.webp": "83160a87e15313901cc202d3550523f2e6a3c226f7b5a1c1263007463cce06dd",
+    "cve-2026-27212-swiper-prototype-pollution/assets/cve-2026-27212-github-advisory.webp": "58f2efc22cc8adf02b0b61c8f912d436b9fef64a2c64762d3ac691dee9545f9c",
+    "cve-2026-27212-swiper-prototype-pollution/assets/cve-2026-27212-local-npm-audit.webp": "2ca76b3158bb4eda49807c0384812c81468a5c7908a00da238134c6710082150",
+    "cve-2026-27212-swiper-prototype-pollution/assets/cve-2026-27212-nvd-record.webp": "fd1b49cd0f253658e05c45c98b6cbbf4ff2106d851a5c936797216931c3bf9e8"
+  }
+}
